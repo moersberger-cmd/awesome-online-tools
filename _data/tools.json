@@ -1748,6 +1748,14 @@
     "featured": false
   },
   {
+    "name": "SealedInbox",
+    "url": "https://sealedinbox.eu/",
+    "description": "Create GDPR-compliant temporary disposable email inboxes hosted in Germany for software testing, QA workflows, and privacy protection without registration.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
