@@ -1748,6 +1748,14 @@
     "featured": false
   },
   {
+    "name": "Mailcheck",
+    "url": "https://mailcheck.moersbergerit.de/en/",
+    "description": "Check whether an email address belongs to a disposable or alias service using syntax, live MX records, and curated blocklists without storing addresses.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
