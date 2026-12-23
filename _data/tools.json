@@ -1075,6 +1075,14 @@
     "featured": false
   },
   {
+    "name": "MoersbergerIT GiroCode Generator",
+    "url": "https://www.moersbergerit.de/girocode-generator/",
+    "description": "Free browser-based EPC QR (GiroCode) generator for SEPA bank transfers with IBAN validation, PNG and SVG export, running locally without uploads.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
