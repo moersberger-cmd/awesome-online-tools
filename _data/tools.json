@@ -56,6 +56,14 @@
     "featured": false
   },
   {
+    "name": "DMARC-Check",
+    "url": "https://dmarc.moersbergerit.de/",
+    "description": "Inspect live SPF, DKIM, and DMARC DNS records for any domain directly in the browser with clear policy explanations and no sign-up.",
+    "category": "Network Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Tesla Wrap Gallery",
     "url": "https://teslawrap.io/design",
     "category": "Image Tools",
