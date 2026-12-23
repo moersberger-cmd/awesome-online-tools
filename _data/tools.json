@@ -4826,6 +4826,14 @@
     "featured": false
   },
   {
+    "name": "MoersbergerTools",
+    "url": "https://www.moersbergertools.de/",
+    "description": "Use over fifty free browser utilities including an e-invoice viewer, PDF tools, and classroom planners running locally without registration.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
