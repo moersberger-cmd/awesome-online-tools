@@ -2465,6 +2465,14 @@
     "featured": false
   },
   {
+    "name": "TafelHeld",
+    "url": "https://tafelheld.moersbergerit.de/",
+    "description": "Run a privacy-friendly digital classroom board with timer, name picker, groups, seating plans, and QR polls without requiring student accounts.",
+    "category": "Education Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Productivity Tools",
     "description": "Free browser tools for PDFs, images, text and Asia-focused calculators; no sign-up, files processed locally on your device.",
     "featured": false,
